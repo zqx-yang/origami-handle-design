@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "handledesign"
+version = "0.1.0"
+description = "Design and vet DNA-origami handle extensions: thermodynamic QC, required motifs, cross-talk and scaffold screening"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["pandas>=1.5", "numpy>=1.21"]
+keywords = ["DNA origami", "DNA nanotechnology", "sequence design", "handles", "staple extensions"]
+
+[project.optional-dependencies]
+thermo = ["primer3-py>=2.0"]
+vienna = ["ViennaRNA>=2.5"]
+xlsx = ["openpyxl>=3.0"]
+all = ["primer3-py>=2.0", "ViennaRNA>=2.5", "openpyxl>=3.0"]
+dev = ["pytest>=7", "primer3-py>=2.0", "ViennaRNA>=2.5", "openpyxl>=3.0"]
+
+[project.scripts]
+handledesign = "handledesign.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,5 @@
+row,direction,length,require,require_pos,tm_target,tm_tol,gc_min,gc_max
+staple_01,3,24,TTATACATCTA,junction,,,,
+staple_02,3,24,TTATACATCTA,junction,,,,
+staple_05,5,20,,,58,2,,
+staple_08,3,18,GTGTGT,distal,,,0.3,0.7
